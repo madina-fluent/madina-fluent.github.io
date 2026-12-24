@@ -188,14 +188,24 @@
 
 .mobile-menu-socials {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 8px;
 }
 
 .mobile-menu-socials .social {
+  width: 100%;
   justify-content: center;
-  padding: 11px 12px;
-  font-size: 14px;
+  padding: 11px 8px;
+  font-size: 13.5px;
+  gap: 6px;
+  min-width: 0;
+  white-space: nowrap;
+}
+
+.mobile-menu-socials .social.tg {
+  grid-column: 1 / -1;
+  font-size: 14.5px;
+  padding: 12px 14px;
 }
 
 @media (min-width: 720px) {
@@ -463,6 +473,62 @@
   gap: 10px;
 }
 
+.about .socials {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.about .socials .social {
+  width: 100%;
+  justify-content: center;
+  padding: 12px 8px;
+  font-size: 13.5px;
+  gap: 6px;
+  min-width: 0;
+  white-space: nowrap;
+}
+
+.about .socials .social svg {
+  width: 18px;
+  height: 18px;
+}
+
+.about .socials .social.tg {
+  grid-column: 1 / -1;
+  font-size: 15px;
+  padding: 13px 18px;
+  gap: 9px;
+}
+
+.about .socials .social.tg svg {
+  width: 20px;
+  height: 20px;
+}
+
+@media (min-width: 640px) {
+  .about .socials {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+  }
+  .about .socials .social {
+    width: auto;
+    padding: 12px 18px;
+    font-size: 15px;
+    gap: 9px;
+  }
+  .about .socials .social svg {
+    width: 20px;
+    height: 20px;
+  }
+  .about .socials .social.tg {
+    grid-column: auto;
+  }
+}
+
 .social {
   display: inline-flex;
   align-items: center;
@@ -472,6 +538,7 @@
   font-size: 15px;
   padding: 12px 18px;
   border-radius: 999px;
+  border: 2px solid transparent;
   background: var(--choc);
   color: #fff;
   transition: transform .15s, filter .15s, background .2s, border-color .2s, color .2s;
@@ -731,12 +798,15 @@
 
 .steps {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 10px;
   text-align: left;
+  width: 100%;
+  max-width: 100%;
   margin: 22px 0 26px;
 }
 
-.steps div {
+.steps > div {
   background: rgba(255, 255, 255, .12);
   border-radius: 16px;
   padding: 14px 16px;
@@ -744,6 +814,15 @@
   gap: 14px;
   align-items: center;
   font-size: 15px;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.steps span {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: break-word;
 }
 
 .steps b {
@@ -763,40 +842,72 @@
   color: var(--caramel-ink);
   box-shadow: 0 8px 22px rgba(0, 0, 0, .2);
   width: 100%;
+  max-width: 100%;
   font-size: 17px;
   padding: 18px;
 }
 
 .final-note {
-  margin-top: 16px;
-  font-size: 14px;
+  margin-top: 20px;
+  font-size: 14.5px;
   color: #DCEBF8;
 }
 
-.final .socials {
-  justify-content: center;
+.final-tg-wrap {
   margin-top: 12px;
+  display: flex;
+  justify-content: center;
 }
 
-.final .social.ig {
-  border: 1px solid rgba(255, 255, 255, .2);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, .2);
-}
-
-.final .social.tg {
+.final-tg {
+  width: 100%;
+  max-width: 100%;
+  justify-content: center;
+  padding: 15px 24px;
+  font-size: 16px;
   border: 1px solid rgba(255, 255, 255, .28);
   box-shadow: 0 8px 20px rgba(0, 0, 0, .18);
 }
 
-.final .social.ch {
-  background: rgba(42, 171, 238, .22);
-  color: #fff;
-  border: 2px solid #75D2FC;
+.final-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px 24px;
+  margin-top: 18px;
 }
 
-.final .social.ch:hover {
-  background: #229ED9;
-  border-color: #229ED9;
+.final-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #E3EEF9;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 6px 2px;
+  transition: color .15s;
+}
+
+.final-link span {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-color: rgba(227, 238, 249, .55);
+}
+
+.final-link:hover {
+  color: #fff;
+}
+
+.final-link:hover span {
+  text-decoration-color: #fff;
+}
+
+.final-link svg {
+  width: 19px;
+  height: 19px;
+  flex: none;
 }
 
 footer {
@@ -811,7 +922,8 @@ footer a {
 }
 
 @media (min-width: 640px) {
-  .final .btn-main {
+  .final .btn-main,
+  .final-tg {
     width: auto;
   }
 }
