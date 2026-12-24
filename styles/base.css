@@ -1,22 +1,88 @@
 :root {
+  color-scheme: light dark;
   --choc: #3B2A22;
   --choc2: #5A4034;
   --mocha: #8B6A55;
   --denim: #2F6FB0;
   --denim-d: #1F4F82;
+  --denim-ink: #1F4F82;
+  --btn-main-bg: #2F6FB0;
+  --btn-main-hover: #1F4F82;
+  --block-h-bg: #2F6FB0;
+  --final-bg: #2F6FB0;
+  --gift-bg: #3B2A22;
   --sky: #DCEBF8;
   --sky2: #EEF5FC;
   --caramel: #F3B562;
   --caramel-l: #FCE9CC;
+  --caramel-ink: #2A1D16;
   --cream: #FFF8EF;
   --ok: #2E8B57;
   --ok-l: #E3F4EA;
   --bad: #C0453A;
   --bad-l: #FBE6E3;
   --white: #fff;
+  --surface: #fff;
   --line: #E3D6CC;
+  --nav-bg: rgba(255, 255, 255, .94);
+  --overlay-bg: rgba(59, 42, 34, .36);
+  --trust-bg: rgba(255, 255, 255, .72);
+  --trust-border: rgba(47, 111, 176, .16);
+  --trust-star: #B47418;
+  --lv2-ink: #8A5A14;
+  --lv3-bg: #3B2A22;
+  --lv3-ink: #fff;
+  --trap-ink: #7A4E10;
+  --fb-ok-ink: #1E5E3A;
+  --fb-no-ink: #8A2E26;
+  --chat-bg: #E9EEF3;
+  --ch-bg: #E8F6FD;
+  --ch-ink: #1982B8;
   --r: 20px;
   --nav-h: 60px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --choc: #F4ECE4;
+    --choc2: #CFC2B5;
+    --mocha: #A89788;
+    --denim: #5CA3EA;
+    --denim-d: #3F85CC;
+    --denim-ink: #93C5FA;
+    --btn-main-bg: #2E73B8;
+    --btn-main-hover: #245D96;
+    --block-h-bg: #1F4B7A;
+    --final-bg: #183B61;
+    --gift-bg: #251D17;
+    --sky: #1A2838;
+    --sky2: #212A34;
+    --caramel: #F3B562;
+    --caramel-l: #3B2C18;
+    --caramel-ink: #241710;
+    --cream: #1B1714;
+    --ok: #4AC282;
+    --ok-l: #163123;
+    --bad: #EE7468;
+    --bad-l: #3A1D1B;
+    --white: #141210;
+    --surface: #1E1B18;
+    --line: #332D28;
+    --nav-bg: rgba(20, 18, 16, .92);
+    --overlay-bg: rgba(0, 0, 0, .62);
+    --trust-bg: rgba(30, 27, 24, .82);
+    --trust-border: rgba(147, 197, 250, .2);
+    --trust-star: #F3B562;
+    --lv2-ink: #F7CA88;
+    --lv3-bg: #F4ECE4;
+    --lv3-ink: #1E1815;
+    --trap-ink: #F7CA88;
+    --fb-ok-ink: #9BE2BA;
+    --fb-no-ink: #F5ACA5;
+    --chat-bg: #171D24;
+    --ch-bg: rgba(42, 171, 238, .16);
+    --ch-ink: #75D2FC;
+  }
 }
 
 * {
@@ -118,22 +184,22 @@ mark {
 }
 
 .btn-main {
-  background: var(--denim);
+  background: var(--btn-main-bg);
   color: #fff;
   box-shadow: 0 8px 22px rgba(47, 111, 176, .35);
 }
 
 .btn-main:hover {
-  background: var(--denim-d);
+  background: var(--btn-main-hover);
 }
 
 .btn-choc {
-  background: var(--choc);
-  color: #fff;
+  background: var(--lv3-bg);
+  color: var(--lv3-ink);
 }
 
 .btn-ghost {
-  background: #fff;
+  background: var(--surface);
   color: var(--choc);
   border: 2px solid var(--choc);
 }

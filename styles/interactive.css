@@ -40,29 +40,29 @@
 
 .lv1 {
   background: var(--sky);
-  color: var(--denim-d);
+  color: var(--denim-ink);
 }
 
 .lv2 {
   background: var(--caramel-l);
-  color: #8A5A14;
+  color: var(--lv2-ink);
 }
 
 .lv3 {
-  background: var(--choc);
-  color: #fff;
+  background: var(--lv3-bg);
+  color: var(--lv3-ink);
 }
 
 .lv-trap {
   background: var(--caramel-l);
-  color: #7A4E10;
+  color: var(--trap-ink);
 }
 
 .progress {
   position: sticky;
   top: var(--nav-h);
   z-index: 40;
-  background: #fff;
+  background: var(--white);
   padding: 10px 0;
   margin-top: 20px;
 }
@@ -96,7 +96,7 @@
 }
 
 .block-h {
-  background: var(--denim);
+  background: var(--block-h-bg);
   color: #fff;
   border-radius: var(--r) var(--r) 0 0;
   padding: 20px 22px;
@@ -130,7 +130,7 @@
 }
 
 .card {
-  background: #fff;
+  background: var(--surface);
   border-radius: 16px;
   margin-bottom: 10px;
   overflow: hidden;
@@ -216,7 +216,7 @@
   font-size: 14px;
   font-weight: 700;
   margin-bottom: 10px;
-  color: #7A4E10;
+  color: var(--trap-ink);
 }
 
 .def {
@@ -289,11 +289,11 @@
   padding: 9px 14px;
   border-radius: 999px;
   background: var(--sky);
-  color: var(--denim-d);
+  color: var(--denim-ink);
 }
 
 .c-act .kn {
-  background: #fff;
+  background: var(--surface);
   border: 2px solid var(--ok);
   color: var(--ok);
 }
@@ -335,7 +335,7 @@
 }
 
 .task {
-  background: #fff;
+  background: var(--surface);
   border-radius: 16px;
   padding: 16px;
   margin-bottom: 12px;
@@ -387,7 +387,7 @@
 }
 
 .chat {
-  background: #E9EEF3;
+  background: var(--chat-bg);
   border-radius: 14px;
   padding: 12px;
   margin-bottom: 12px;
@@ -402,12 +402,12 @@
 }
 
 .bub.in {
-  background: #fff;
+  background: var(--surface);
   border-bottom-left-radius: 4px;
 }
 
 .bub.out {
-  background: var(--denim);
+  background: var(--btn-main-bg);
   color: #fff;
   margin-left: auto;
   border-bottom-right-radius: 4px;
@@ -475,13 +475,13 @@
 .fb.ok {
   display: block;
   background: var(--ok-l);
-  color: #1E5E3A;
+  color: var(--fb-ok-ink);
 }
 
 .fb.no {
   display: block;
   background: var(--bad-l);
-  color: #8A2E26;
+  color: var(--fb-no-ink);
 }
 
 @keyframes shake {
@@ -544,7 +544,7 @@
 
 /* gift */
 .gift {
-  background: var(--choc);
+  background: var(--gift-bg);
   color: #fff;
   border-radius: 28px;
   padding: 30px 24px;
@@ -596,7 +596,7 @@
 
 .gift .btn {
   background: var(--caramel);
-  color: var(--choc);
+  color: var(--caramel-ink);
 }
 
 /* test */
@@ -605,7 +605,7 @@
 }
 
 .tbox {
-  background: #fff;
+  background: var(--surface);
   border-radius: 24px;
   padding: 22px;
   margin-top: 20px;
