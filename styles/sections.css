@@ -550,6 +550,8 @@
 
 .social.ig {
   background: linear-gradient(135deg, #833AB4 0%, #E1306C 55%, #F77737 100%);
+  background-origin: border-box;
+  background-clip: border-box;
   color: #fff;
   box-shadow: 0 6px 18px rgba(225, 48, 108, .28);
 }
@@ -561,6 +563,8 @@
 
 .social.tg {
   background: linear-gradient(135deg, #2AABEE 0%, #229ED9 100%);
+  background-origin: border-box;
+  background-clip: border-box;
   color: #fff;
   box-shadow: 0 6px 18px rgba(34, 158, 217, .3);
 }
