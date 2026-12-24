@@ -1,0 +1,138 @@
+:root {
+  --choc: #3B2A22;
+  --choc2: #5A4034;
+  --mocha: #8B6A55;
+  --denim: #2F6FB0;
+  --denim-d: #1F4F82;
+  --sky: #DCEBF8;
+  --sky2: #EEF5FC;
+  --caramel: #F3B562;
+  --caramel-l: #FCE9CC;
+  --cream: #FFF8EF;
+  --ok: #2E8B57;
+  --ok-l: #E3F4EA;
+  --bad: #C0453A;
+  --bad-l: #FBE6E3;
+  --white: #fff;
+  --line: #E3D6CC;
+  --r: 20px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 64px;
+}
+
+body {
+  font-family: "Manrope", system-ui, -apple-system, sans-serif;
+  color: var(--choc);
+  background: var(--white);
+  line-height: 1.6;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, .serif {
+  font-family: "Playfair Display", Georgia, serif;
+  line-height: 1.15;
+  color: var(--choc);
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+  color: inherit;
+}
+
+.wrap {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+section {
+  padding: 56px 0;
+}
+
+.eyebrow {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--denim);
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-size: clamp(30px, 7vw, 42px);
+  margin-bottom: 12px;
+}
+
+.lead {
+  font-size: 17px;
+  color: var(--choc2);
+}
+
+mark {
+  background: linear-gradient(transparent 55%, var(--caramel-l) 55%);
+  color: inherit;
+  padding: 0 2px;
+}
+
+/* buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 16px;
+  padding: 16px 26px;
+  border-radius: 999px;
+  transition: transform .15s, background .2s;
+}
+
+.btn:active {
+  transform: scale(.97);
+}
+
+.btn-main {
+  background: var(--denim);
+  color: #fff;
+  box-shadow: 0 8px 22px rgba(47, 111, 176, .35);
+}
+
+.btn-main:hover {
+  background: var(--denim-d);
+}
+
+.btn-choc {
+  background: var(--choc);
+  color: #fff;
+}
+
+.btn-ghost {
+  background: #fff;
+  color: var(--choc);
+  border: 2px solid var(--choc);
+}
+
+.btn svg {
+  width: 20px;
+  height: 20px;
+  flex: none;
+}
