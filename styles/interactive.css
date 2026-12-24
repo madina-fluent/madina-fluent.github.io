@@ -53,9 +53,14 @@
   color: #fff;
 }
 
+.lv-trap {
+  background: var(--caramel-l);
+  color: #7A4E10;
+}
+
 .progress {
   position: sticky;
-  top: 57px;
+  top: var(--nav-h);
   z-index: 40;
   background: #fff;
   padding: 10px 0;

@@ -43,7 +43,10 @@ function initFinalTest() {
     next.onclick = function () {
       tIdx++;
       renderTest();
-      tbox.scrollIntoView({ behavior: "smooth", block: "start" });
+      var rect = tbox.getBoundingClientRect();
+      if (rect.top < 64 || rect.top > window.innerHeight * 0.5) {
+        tbox.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
     };
 
     tbox.appendChild(opts);

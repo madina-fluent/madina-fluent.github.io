@@ -13,6 +13,7 @@ function initQuizletButton() {
   }
 }
 
+initNav();
 initPhrases();
 initFinalTest();
 initQuizletButton();

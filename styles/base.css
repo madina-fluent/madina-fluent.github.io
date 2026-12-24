@@ -16,6 +16,7 @@
   --white: #fff;
   --line: #E3D6CC;
   --r: 20px;
+  --nav-h: 60px;
 }
 
 * {
@@ -26,7 +27,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 64px;
+  scroll-padding-top: calc(var(--nav-h) + 8px);
 }
 
 body {
@@ -54,6 +55,12 @@ button {
   border: none;
   background: none;
   color: inherit;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--caramel);
+  outline-offset: 2px;
 }
 
 .wrap {
@@ -129,6 +136,10 @@ mark {
   background: #fff;
   color: var(--choc);
   border: 2px solid var(--choc);
+}
+
+.btn-ghost:hover {
+  background: var(--cream);
 }
 
 .btn svg {

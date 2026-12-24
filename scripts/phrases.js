@@ -32,6 +32,8 @@ function initPhrases() {
         "c-h",
         '<span class="c-n">' + n + '</span><span class="c-t"><b>' + c[0] + "</b><span>" + c[2] + '</span></span><span class="lv ' + lv[0] + '">' + lv[1] + '</span><span class="c-arr">+</span>'
       );
+      head.type = "button";
+      head.setAttribute("aria-expanded", "false");
 
       var body = el("div", "c-b");
       var h = "";
@@ -43,6 +45,7 @@ function initPhrases() {
 
       var act = el("div", "c-act");
       var btnKnown = el("button", "kn", known[id] ? "✓ Я знаю" : "Я знаю");
+      btnKnown.type = "button";
       btnKnown.onclick = function () {
         known[id] = !known[id];
         if (!known[id]) delete known[id];
@@ -54,7 +57,10 @@ function initPhrases() {
 
       act.appendChild(btnKnown);
       body.appendChild(act);
-      head.onclick = function () { card.classList.toggle("open"); };
+      head.onclick = function () {
+        var isOpen = card.classList.toggle("open");
+        head.setAttribute("aria-expanded", String(isOpen));
+      };
 
       card.appendChild(head);
       card.appendChild(body);
